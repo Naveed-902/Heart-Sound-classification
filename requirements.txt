@@ -1,0 +1,7 @@
+tensorflow>=2.0.0
+numpy
+pandas
+matplotlib
+scipy
+librosa
+scikit-learn
